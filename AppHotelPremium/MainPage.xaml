@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppHotelPremium.MainPage"
+             BackgroundColor="#0F172A">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="25"
+            VerticalOptions="Center">
+
+            <Label
+                Text="AppHotel Premium"
+                FontSize="36"
+                FontAttributes="Bold"
+                TextColor="White"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Faça sua reserva com conforto e praticidade"
+                FontSize="18"
+                TextColor="#CBD5E1"
+                HorizontalTextAlignment="Center"/>
+
+            <Frame
+                BackgroundColor="#1E293B"
+                CornerRadius="20"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Entry
+                        x:Name="txtNome"
+                        Placeholder="Digite seu nome"
+                        BackgroundColor="White"
+                        TextColor="Black"/>
+
+                    <DatePicker
+                        x:Name="checkin"
+                        BackgroundColor="White"/>
+
+                    <DatePicker
+                        x:Name="checkout"
+                        BackgroundColor="White"/>
+
+                    <Button
+                        Text="Reservar Agora"
+                        BackgroundColor="#38BDF8"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="15"
+                        HeightRequest="50"
+                        Clicked="Button_Clicked"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Label
+                x:Name="lblResultado"
+                Text=""
+                TextColor="White"
+                FontSize="18"
+                HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
